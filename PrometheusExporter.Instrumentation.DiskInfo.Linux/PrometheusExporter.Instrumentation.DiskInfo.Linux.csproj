@@ -10,7 +10,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="LinuxDotNet.Disk" Version="3.0.0" />
+    <PackageReference Include="LinuxDotNet.Disk" Version="3.1.0" />
   </ItemGroup>
 
   <ItemGroup>
